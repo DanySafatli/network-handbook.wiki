@@ -1,4 +1,15 @@
 `# show mac address-table`  
-List the MAC addresse(s) associated to switch  
+* List the MAC addresse(s) associated to switch  
 `# show mac address-table dynamic`  
-List the dynamic (addresses that were newly created) MAC addresse(s) associated to switch  
+List the dynamic MAC addresse(s) associated to switch. These include all that have the Dynamic type variable  
+`# show interface VLAN 10`  
+* List the VLAN associated to switch  
+`# show interface f0/12`  
+* View state and status of interface  
+* Top line will provide state "up (connected or not)" Two checks, first if cable is connected properly, then if cable possibility of sending traffic
+* Speed and duplex type 
+* Many other details 
+`# show spanning-tree`  
+* List all ports that are currently active on the switch and the spanning tree status  
+`# show run interface g0/2`  
+* Displays the running configuration of the port  
