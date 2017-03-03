@@ -1663,8 +1663,10 @@ Entry level certification
 - Larger WiFi Installations
 - Unidirectional
 - Point to Point Wireless Directional Antenna
- * Yagi Antenna
-  
+  * Yagi Antenna
+- Signal Strength and Quality
+  * Measured in Decibels (dB)
+
 
   
 
