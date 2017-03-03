@@ -1728,3 +1728,45 @@ Entry level certification
   * "ht" - high throughput
 
 ## 2.6 Network Monitoring
+
+### Basics of Network Monitoring
+- Simple Network Management Protocol (SNMP)
+  * SNMP GET
+  * SNMP REPLY
+  * SNMP v1 and v2c
+    - Lacks encryption/authentication
+  * SNMP v3
+    - Allows encryption/authentication
+  * Management Information Base (MIB)
+    - List of client properties to monitor
+    - Unique MIB Number for each property MIBs
+- SNMP Functions
+  * Walk
+    - Using the GET and GET NEXT, discovers all MIBS in a "tree"
+  * TRAP
+    - Client sends an urgent information directly to server
+- Switch Port Mirroring
+- Wireless Site Survey
+  * Spectrum Analyzer
+
+### Network Access Control (NAC)
+- 802.1x
+
+### Documentation
+- Diagrams
+- Asset management
+- IP address management
+- VLAN management
+- Vendor Information
+- Operating Procesdures
+  * Internal (IOP) / Standard (SOP)
+
+### Security Information and Event Management
+- Analyzes alerts, traps, logs, and other data
+- Correlates and reports
+- Alerts on events
+- Baseline
+  * Determine "normal" network behavior or device behavior
+  * Helps identify potential bottlenecks
+  * Plan for future network needs
+
