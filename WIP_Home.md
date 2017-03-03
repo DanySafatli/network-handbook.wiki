@@ -1676,6 +1676,11 @@ Entry level certification
   * Sharing files
   * Toys
 - Mesh
+  * Ad hoc network type
+  * Large flexible network
+  * Devices may act as clients and repeaters
+  * "Self healing"
+  * many non-consumer uses
 - Infrastructure
   * Access Point
   * BSS - Basic Service Set
@@ -1686,6 +1691,7 @@ Entry level certification
     - VLAN Pooling
   * Home/Small Office WiFi
   * Enterprise WiFi
+- Wireless Bridge
 
 
 
