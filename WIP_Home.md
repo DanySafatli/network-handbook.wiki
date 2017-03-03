@@ -1661,8 +1661,9 @@ Entry level certification
 - MAC address filtering
 - Security
 - Larger WiFi Installations
-
-
+- Unidirectional
+- Point to Point Wireless Directional Antenna
+Yagi Antenna
   
 
   
