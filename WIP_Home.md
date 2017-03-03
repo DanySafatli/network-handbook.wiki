@@ -1640,7 +1640,7 @@ Entry level certification
   * Frames
   * MAC addresses
 
-## 2.3 Examining Wireless Ethernet
+## 2.4 Examining Wireless Ethernet
 
 ### Wireless Physics
 - Electromagnetic Spectrum
@@ -1693,7 +1693,7 @@ Entry level certification
   * Enterprise WiFi
 - Wireless Bridge
 
-### Wireless Ethernet Protocols
+## Wireless Ethernet Protocols 2.5
 - 802.11a
   * Uses 5.0 GHz spectrum ONLY
   * Up to 54 Mbps bandwidth
@@ -1726,3 +1726,5 @@ Entry level certification
   * Emulates 802.11n speeds
   * Uses multiple legacy access points and MIMO
   * "ht" - high throughput
+
+## 2.6 Network Monitoring
