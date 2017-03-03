@@ -1666,6 +1666,27 @@ Entry level certification
   * Yagi Antenna
 - Signal Strength and Quality
   * Measured in Decibels (dB)
+  * Signal-to-Noise Ratio
+- Noise
+
+### Wireless Topologies and Management
+- Ad Hoc
+  * Typically small WiFi networks
+  * Internet connection sharing (HotSpot)
+  * Sharing files
+  * Toys
+- Mesh
+- Infrastructure
+  * Access Point
+  * BSS - Basic Service Set
+  * ESS - Extended Service Set
+    - Fat (Thick) Access Points
+    - All sending out same SSID
+    - Wireless LAN Controller LWAP (Light Weight Access Protocol)
+    - VLAN Pooling
+  * Home/Small Office WiFi
+  * Enterprise WiFi
+
 
 
   
