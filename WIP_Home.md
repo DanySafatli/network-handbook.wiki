@@ -1663,7 +1663,7 @@ Entry level certification
 - Larger WiFi Installations
 - Unidirectional
 - Point to Point Wireless Directional Antenna
-Yagi Antenna
+ * Yagi Antenna
   
 
   
