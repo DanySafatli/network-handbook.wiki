@@ -1693,7 +1693,36 @@ Entry level certification
   * Enterprise WiFi
 - Wireless Bridge
 
-
-
-  
-
+### Wireless Ethernet Protocols
+- 802.11a
+  * Uses 5.0 GHz spectrum ONLY
+  * Up to 54 Mbps bandwidth
+  * Initially for enterprise only
+- 802.11b
+  * Uses 2.4 GHz spectrum ONLY
+  * Up to 11 Mbps bandwidth
+  * Initially for SOHO use
+- 802.11g
+  * Uses 2.4 GHz spectrum ONLY
+  * Up to 54 Mbps bandwidth
+  * Enterprise/SOHO
+  * Backwards compatible with 802.11b
+- 802.11n
+  * Uses 2.4 and 5.0 GHz Spectrum
+  * Up to 300 Mbps bandwidth
+  * Uses MIMO (Multiple In Multiple Out)
+  * MU-MIMO
+    - Multi-user Multiple In Multiple Out
+    - Allows more than one wireless client, with multiple antennas, the ability to use the same access point with multiple antennas, at the same time
+- 802.11ac
+  * Uses 5.0 GHz spectrum ONLY
+  * up to 1.3 Gbps bandwidth 
+  * MIMO and beamforming
+- Goodput
+  * The measurement of the amount of useful data transferred divided by the time it took to transfer
+  * Typically measured in bits/second
+  * Total bits sent - header/control information = useful data
+- 802.11a-ht and 801.11g-ht
+  * Emulates 802.11n speeds
+  * Uses multiple legacy access points and MIMO
+  * "ht" - high throughput
