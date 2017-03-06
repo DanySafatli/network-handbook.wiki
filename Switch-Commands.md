@@ -15,4 +15,8 @@ List the dynamic MAC addresse(s) associated to switch. These include all that ha
 * Displays the running configuration of the port  
 `switch(config)# interface range fa0/1-15`  
 `switch(config)# shutdown`  
-* Indicates range of 1-15 ports then shuts the range of ports down 
+* Indicates range of 1-15 ports then shuts the range of ports down  
+`switch(config)# ip dhcp snooping`  
+`switch(config)# show run dhcp`  
+`switch(config)# copy run start`  
+* DHCP snooping Cisco commands  
