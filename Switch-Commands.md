@@ -13,6 +13,6 @@ List the dynamic MAC addresse(s) associated to switch. These include all that ha
 * List all ports that are currently active on the switch and the spanning tree status  
 `# show run interface g0/2`  
 * Displays the running configuration of the port  
-'switch(config)# interface range fa0/1-15'  
-'switch(config)# shutdown  
+`switch(config)# interface range fa0/1-15`  
+`switch(config)# shutdown`  
 * Indicates range of 1-15 ports then shuts the range of ports down 
