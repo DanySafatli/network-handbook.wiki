@@ -20,3 +20,7 @@ List the dynamic MAC addresse(s) associated to switch. These include all that ha
 `switch(config)# show run dhcp`  
 `switch(config)# copy run start`  
 * DHCP snooping Cisco commands  
+`switch(config)# ip arp inspection vlan 1`  
+`switch(config)# interface gigabitethernet 0/1`  
+`switch(config-if)# ip arp inspection trust`  
+* ARP inspection Cisco commands  
