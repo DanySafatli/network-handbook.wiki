@@ -1,5 +1,8 @@
 Referenced: https://www.unixmen.com/x2go-an-open-source-remote-desktop-solution-for-linux/
 
+X2Go: An Open Source Remote Desktop Solution For Linux
+By SK
+
 
 X2Go: An Open Source Remote Desktop Solution For Linux
 By SK
